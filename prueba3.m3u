@@ -406,20 +406,23 @@ https://hd-auth.skylinewebcams.com/live.m3u8?a=boc0u07b5qkeh52m5lcqv2s4e9
 
 
 
-#EXTINF:3.990,
-https://hddn55.skylinewebcams.com/1089livic-1795767724424.ts
-#EXTINF:4.000,
-https://hddn55.skylinewebcams.com/1089livic-1795767728616.ts
-#EXTINF:4.000,
-https://hddn55.skylinewebcams.com/1089livic-1795767732606.ts
-#EXTINF:4.000,
-https://hddn55.skylinewebcams.com/1089livic-1795767738307.ts
-#EXTINF:4.000,
-https://hddn55.skylinewebcams.com/1089livic-1795767742194.ts
-#EXTINF:3.990,
-https://hddn55.skylinewebcams.com/1089livic-1795767746143.ts
-#EXTINF:4.000,
-https://hddn55.skylinewebcams.com/1089livic-1795767750004.ts
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:109572
+#EXT-X-TARGETDURATION:6
+#EXTINF:3.000,
+https://hddn58.skylinewebcams.com/0823livic-1796213232195.ts
+#EXTINF:3.000,
+https://hddn58.skylinewebcams.com/0823livic-1796213235205.ts
+#EXTINF:3.000,
+https://hddn58.skylinewebcams.com/0823livic-1796213238193.ts
+#EXTINF:3.000,
+https://hddn58.skylinewebcams.com/0823livic-1796213241203.ts
+#EXTINF:3.020,
+https://hddn58.skylinewebcams.com/0823livic-1796213244201.ts
+#EXTINF:5.980,
+https://hddn58.skylinewebcams.com/0823livic-1796213247790.ts
+#EXTINF:3.000,
+https://hddn58.skylinewebcams.com/0823livic-1796213253441.ts
 
 
 
