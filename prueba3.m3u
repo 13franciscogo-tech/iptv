@@ -160,8 +160,6 @@ https://5d8d85cf2c308.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
 
 
-#EXTINF:-1 tvg-id="SevillaFCTV.es@SD",Sevilla FC TV (360p) [Not 24/7]
-https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr@Spain",Eurosport 1 Spain (576p)
 http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Spain",Eurosport 2 Spain (1080p)
@@ -256,7 +254,7 @@ https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_ch
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 group-title="Japón",NHK World inglés
 https://media-osa.hls.nhkworld.jp/hls/w/live/1/sig/45ae6bf6dcf644cfbf5fe0e13dc72d6333bcfdbb60a040d574b3fd4f93c64313/v2.m3u8
-
+https://media-osa.hls.nhkworld.jp/hls/w/live/1/sig/447d4a8b8bab173949465f755c1df49b12ade29f8820e3378f271e2df9a8df1d/a1.m3u8
 
 
 #EXTINF:-1 group-title="TV" tvg-id="NauticalChannel.it" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/NauticalChannel.it.png",Nautical Channel
