@@ -326,14 +326,14 @@ https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 
 
-#EXTINF:-1 tvg-id="Argelia",24h Noticias
+#EXTINF:-1 tvg-id="Argelia",Argelia 24h Noticias
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+
 #EXTINF:-1 tvg-id="Marruecos",Al Aoula
 https://cdn.live.easybroadcast.io/abr_corp/73_aloula_w1dqfwm/corp/73_aloula_w1dqfwm_240p/chunks_dvr.m3u8?token=1ibdACWNvs7n8awLan11-hoCuAmY7HbbNFww-KntA_Q&expires=1796203736&token_path=%2Fabr_corp%2F73_aloula_w1dqfwm
 https://cdn.live.easybroadcast.io/abr_corp/73_aloula_w1dqfwm/corp/73_aloula_w1dqfwm_240p/chunks_dvr.m3u8?token=Slz6-ZBZJvRfB2ifVdDpLRznlyB-qan4IgUyq9kZA0k&expires=1795776813&token_path=%2Fabr_corp%2F73_aloula_w1dqfwm
 #EXTINF:-1 group-title="Marruecos" tvg-logo="https://www.livehdtv.net/uploads/kanal/29810Al%20Maghribia%20logo.png",Al Maghribia live
 https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/corp/73_almaghribia_83tz85q_480p/chunks_dvr.m3u8?token=bNtRZP_srdkzoQRYtYE9oG1To4JPIxJ8q3LWw2tGGe8&expires=1795776949&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q
-
 #EXTINF:-1 tvg-id="Marruecos",2M
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/1f57cb9d-3dd1-469a-a9c1-f64cefa1f406/3.m3u8
 #EXTINF:-1 tvg-id="Marruecos",Medi TV
@@ -346,6 +346,7 @@ https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/corp/73_tamazigh
 https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/corp/73_almaghribia_83tz85q_480p/chunks_dvr.m3u8?token=RTqmUku1h6G7tviwph6aeZa7E7rZLwAfBVgMDprq0hQ&expires=1796205982&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q
 
 #EXTINF:-1 tvg-id="Gibraltar",Gibraltar TV
+https://live-ak.vimeocdn.com/exp=1796207220~acl=%2F175590c9-7b61-48c5-bc04-69bebe19478f%2F%2A~hmac=b20ef028fa5a0cde47e68112c79e4f6179d50e6a0f8fac0bc91921f6c5bc77e3/175590c9-7b61-48c5-bc04-69bebe19478f/avc/240p/chunklist.m3u8?_HLS_skip=YES
 https://live-ak.vimeocdn.com/exp=1795779415~acl=%2F498a9bea-d840-4b9a-8b45-37bb853a6873%2F%2A~hmac=913e5c66a015d62a95326c137b366fe5d69f3a4e53cd55d7b4566ed5fd2b1e96/498a9bea-d840-4b9a-8b45-37bb853a6873/avc/360p/chunklist.m3u8
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Gibraltar - Paso fronterizo 1
