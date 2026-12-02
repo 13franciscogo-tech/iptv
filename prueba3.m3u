@@ -101,15 +101,21 @@ http://158.172.155.130:8000/play/a0dp/index.m3u8
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master480p.m3u8
 #EXTINF:-1 group-title="Otros" tvg-logo="https://imgs.search.brave.com/Pw46bMDQaH9BFNJ1oLPjgDfzbRKiIGezkrtAowDGCKs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzJjLzk2/LzAwLzJjOTYwMDMy/NWJkNWY4ZTM5NGM4/MzcyZDI4MzYxMjE5/LmpwZw",Aljazeera (inglés)
 https://amg00222-amg00222c4-amgplt0007.playout.now3.amagi.tv/aljazeera-noscte/playlist360P.m3u8
+#EXTINF:-1 group-title="Cuba",Cubavisión TV
+https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/chunklist_b1728000.m3u8
 
 ###  Deportes ###
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://digitalhub.fifa.com/transform/befe3a64-328b-453c-8b58-0faeb9103684/FIFA_Logo_White_Generic?&io=transform:fill&quality=75",FIFA+
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://digitalhub.fifa.com/transform/befe3a64-328b-453c-8b58-0faeb9103684/FIFA_Logo_White_Generic?&io=transform:fill&quality=75",FIFA TV
+https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/V00000002/0/HLS/playlist_1200k_20261014T135328.m3u8
 #EXTINF:-1 group-title="Deportes",Snooker 24/7
+https://wurltripleb.global.transmit.live/us-east-1-b/manifest/6a8df058128d8c6c07aa9add/bef76113-25f7-4255-aea2-9a40159018c2/v1/tripleb_billiardtv_2/sportstribal_eu/latest/main/hls/video-avc1.64001e-mp4a.40.2-3.m3u8?ads.app_bundle=freelivesports.tv&ads.app_name=Free+Live+Sports&ads.app_store_url=&ads.channelname=BilliardTV&ads.consent=0&ads.content_genre=Billiards%2CSport&ads.content_livestream=1&ads.coppa=0&ads.device_id=9921daafd5b87222f98256b6f99cafe4&ads.dnt=1&ads.gdpr=1&ads.ic=IAB17&ads.ifa_type=dpid&ads.language=US&ads.rating=PG-13&ads.us_privacy=1NYN&ads.wurl_channel=1360&ads.wurl_name=BilliardTV&h=360&sessionStart=1796201308257&tlSession=2CoNADIGdb3cPbZlOhsETDn5Ic-6GMTcaFVIrGmWKCFXJyxRGiU3kHwjv2pyrJX7ELsRGCj2qDSjYY9AicWDR5hgx41XfLiJJOQkCXmdMa4ZPhKJDKjFLyMbVd-RGpCv65uzc-LqogVMQf8whSKPN-H_2Faw3VAynsMfwZaXcyVAakNZVGUfaTMnu8cJq8WY5tAd4r53bykwjHRZs1NJBDe2mcjXQ6jK1n7DZp-qefkoN1lyhZkeaZ9wWQ8x8Mh7v1_TZnfo5qzhfneFxzMK_I4zq2vi_iV2qZ2DFFQGzNblMRTUOBJeI7yITurV3S-Q03-EOmzdB0mC1QE03RQ-FlSaWMYU3_zymkPVxoA4kSeQzFHJros&tlSessionVer=2&uid=__USER_ID__&w=640
 https://snooker900.tv/api/live/1080p/stream.m3u8?t=eyJhbGciOiJIUzI1NiJ9.eyJjaCI6ImxpdmUiLCJpYXQiOjE3OTU3Nzg4ODAsImV4cCI6MTc5NTc3OTE4MH0.BhEfALGa6sjkVtJNGRImRyar2SfW8OgFCfu0L8ykmxc
 https://snooker900.tv/api/live/1080p/stream.m3u8?t=eyJhbGciOiJIUzI1NiJ9.eyJjaCI6ImxpdmUiLCJpYXQiOjE3OTU3NzY5MDAsImV4cCI6MTc5NTc3NzIwMH0.BnyV0k6jbWnJBchk0PCwRMR082_epuXFn76CdFYYYbc
 https://snooker900.tv/api/live/1080p/stream.m3u8?t=eyJhbGciOiJIUzI1NiJ9.eyJjaCI6ImxpdmUiLCJpYXQiOjE3OTU3Nzc5ODAsImV4cCI6MTc5NTc3ODI4MH0.XGHHPuqydtYzaDiQzRthhiMgO99Zdhh7FMFuvxxq4K0
-
+#EXTINF:-1 group-title="Deportes",Fenerbahce TV
+https://fbtv.fenerbahce.org/fenerbahcetv.stream/chunklist.m3u8
 
 ### Webcams  ###
 
@@ -253,6 +259,7 @@ https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_ch
 #EXTINF:-1 group-title="TV" tvg-id="DW.de@Espanol" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Deutsche-Welle.png",Deutsche Welle Español
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 group-title="Japón",NHK World inglés
+https://nhk.lls.pbs.org/index_432p.m3u8
 https://media-osa.hls.nhkworld.jp/hls/w/live/1/sig/45ae6bf6dcf644cfbf5fe0e13dc72d6333bcfdbb60a040d574b3fd4f93c64313/v2.m3u8
 https://media-osa.hls.nhkworld.jp/hls/w/live/1/sig/447d4a8b8bab173949465f755c1df49b12ade29f8820e3378f271e2df9a8df1d/a1.m3u8
 
@@ -322,6 +329,7 @@ https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Argelia",24h Noticias
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 #EXTINF:-1 tvg-id="Marruecos",Al Aoula
+https://cdn.live.easybroadcast.io/abr_corp/73_aloula_w1dqfwm/corp/73_aloula_w1dqfwm_240p/chunks_dvr.m3u8?token=1ibdACWNvs7n8awLan11-hoCuAmY7HbbNFww-KntA_Q&expires=1796203736&token_path=%2Fabr_corp%2F73_aloula_w1dqfwm
 https://cdn.live.easybroadcast.io/abr_corp/73_aloula_w1dqfwm/corp/73_aloula_w1dqfwm_240p/chunks_dvr.m3u8?token=Slz6-ZBZJvRfB2ifVdDpLRznlyB-qan4IgUyq9kZA0k&expires=1795776813&token_path=%2Fabr_corp%2F73_aloula_w1dqfwm
 #EXTINF:-1 group-title="Marruecos" tvg-logo="https://www.livehdtv.net/uploads/kanal/29810Al%20Maghribia%20logo.png",Al Maghribia live
 https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/corp/73_almaghribia_83tz85q_480p/chunks_dvr.m3u8?token=bNtRZP_srdkzoQRYtYE9oG1To4JPIxJ8q3LWw2tGGe8&expires=1795776949&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q
@@ -330,6 +338,13 @@ https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/corp/73_almagh
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/1f57cb9d-3dd1-469a-a9c1-f64cefa1f406/3.m3u8
 #EXTINF:-1 tvg-id="Marruecos",Medi TV
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/corp/83_medi1tv-arabic_g90v4ec_1080p/chunks_dvr.m3u8
+#EXTINF:-1 tvg-id="Marruecos",Laayoune TV
+https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/corp/73_laayoune_pgagr52_240p/chunks_dvr.m3u8?token=Q3Y4x_DkzhGiBzTVSXZIdQsKVfrglE-j_NMR1CeDHZM&expires=1796205421&token_path=%2Fabr_corp%2F73_laayoune_pgagr52
+#EXTINF:-1 tvg-id="Marruecos",Tamazight TV
+https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/corp/73_tamazight_tccybxt_240p/chunks_dvr.m3u8?token=eywYN3a6V-PqbfQiEOGssX3DN7trznMn4OfFXTfC3U8&expires=1796205752&token_path=%2Fabr_corp%2F73_tamazight_tccybxt
+#EXTINF:-1 tvg-id="Marruecos",Al Maghribia
+https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/corp/73_almaghribia_83tz85q_480p/chunks_dvr.m3u8?token=RTqmUku1h6G7tviwph6aeZa7E7rZLwAfBVgMDprq0hQ&expires=1796205982&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q
+
 #EXTINF:-1 tvg-id="Gibraltar",Gibraltar TV
 https://live-ak.vimeocdn.com/exp=1795779415~acl=%2F498a9bea-d840-4b9a-8b45-37bb853a6873%2F%2A~hmac=913e5c66a015d62a95326c137b366fe5d69f3a4e53cd55d7b4566ed5fd2b1e96/498a9bea-d840-4b9a-8b45-37bb853a6873/avc/360p/chunklist.m3u8
 
