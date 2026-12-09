@@ -424,6 +424,13 @@ https://hddn58.skylinewebcams.com/0823livic-1796213247790.ts
 #EXTINF:3.000,
 https://hddn58.skylinewebcams.com/0823livic-1796213253441.ts
 
+
+#EXTINF:-1 group-title="Guinea Ecuatorial",TVGE
+https://rpn.bozztv.com/ses/tvge/tvge.smil/chunklist_w56782799_b2560000_t64NzIwcA==.m3u8
+
+
+
+
 ########################################################################################################
 
 ###### RADIOS
@@ -440,6 +447,9 @@ https://cervera.eldialdigital.com:23121/stream
 https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3
 #EXTINF:-1, Golo FM
 https://sp0.redeaudio.com/8154/stream/;
+#EXTINF:-1, Gilao FM
+https://cdn-web.tunein.com/assets/media/blank.mp3
+
 #EXTINF:-1, Radio Sportiva Italia
 https://sportiva.inmystream.it/stream/sportiva
 #EXTINF:-1, Rádio Guadiana FM - Vila Real de Santo António
@@ -451,5 +461,5 @@ http://radioserver11.profesionalhosting.com:9442/stream
 
 
 
-#EXTINF:-1 group-title="Guinea Ecuatorial",TVGE
-https://rpn.bozztv.com/ses/tvge/tvge.smil/chunklist_w56782799_b2560000_t64NzIwcA==.m3u8
+
+
