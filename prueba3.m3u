@@ -447,7 +447,8 @@ http://sp0.redeaudio.com:9844/;
 #EXTINF:-1, Radio Chipiona FM
 https://uk3freenew.listen2myradio.com/live.mp3?typeportmount=s1_19223_stream_425423013
 #EXTINF:-1, Radio Isla Cristina
-# URL de emisión directa no localizada
+http://radioserver11.profesionalhosting.com:9442/stream
+
 
 
 #EXTINF:-1 group-title="Guinea Ecuatorial",TVGE
