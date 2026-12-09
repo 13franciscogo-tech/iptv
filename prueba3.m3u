@@ -435,28 +435,28 @@ https://rpn.bozztv.com/ses/tvge/tvge.smil/chunklist_w56782799_b2560000_t64NzIwcA
 
 ###### RADIOS
 
-#EXTINF:-1, SER+ Sevilla
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/63X7g8YDE4EvKJ45J2nsM1y_bu3oLJesfk-4Bz3wWDg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmVjdG9ybG9nby5l/cy93cC1jb250ZW50/L3VwbG9hZHMvMjAx/NS8xMC9sb2dvLXZl/Y3Rvci1jYWRlbmEt/c2VyLmpwZw",SER+ Sevilla
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_SEVILLA.mp3
-#EXTINF:-1, COPE Más Sevilla
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/66tIAEynWAdYfZuUN8yjnyYsU3Qi2J2aoG4C8Qljql8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cmFkaW8uZXMvMzAw/L2NvcGVtYWRyaWQu/cG5nP3ZlcnNpb249/MTllMGFlYWZkM2Fm/ZmRjZjAzYzNjMDg4/YTk5NWJhZmViNjEx/NjAxNA",COPE Más Sevilla
 http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3
-#EXTINF:-1, EDENEX Radio
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/XnyrzIPXxqdKaGMpD4gYJHa3CbYA1CwuoG1_a7FkB78/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMubXl0dW5lci5t/b2JpL21lZGlhL3R2/b3NfcmFkaW9zLzAz/MS9lZGVuZXguNWVj/ZDBlODUucG5n",EDENEX Radio
 https://cervera.eldialdigital.com:23121/stream
-#EXTINF:-1, Echoes of Bluemar Cryosleep
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",Echoes of Bluemar Cryosleep
 # URL de emisión directa no localizada; falta confirmar la emisora
-#EXTINF:-1, esRadio Sevilla
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",esRadio Sevilla
 https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3
-#EXTINF:-1, Golo FM
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",Golo FM
 https://sp0.redeaudio.com/8154/stream/;
-#EXTINF:-1, Gilao FM
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",Gilao FM
 https://centova.radio.com.pt/proxy/440?mp=/stream&1796815548
 
-#EXTINF:-1, Radio Sportiva Italia
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/nGuNbTmcrNSCIxMz4vKD7l2p2hLK_BxcgtLLaxl58c0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMubXl0dW5lci5t/b2JpL21lZGlhL3R2/b3NfcmFkaW9zLzQ4/OS9yYWRpby1zcG9y/dGl2YS5lNGZkOWMz/NC5wbmc",Radio Sportiva Italia
 https://sportiva.inmystream.it/stream/sportiva
-#EXTINF:-1, Rádio Guadiana FM - Vila Real de Santo António
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/UIXb5YMK4aWAslx_XU6KV2cuDNP_Ybd5DuxJEycuQ-k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9yYWRp/by1vbmxpbmUtcG9y/dHVnYWwuY29tL3N0/b3JhZ2UvcmFkaW9z/LzE4Mjk3LzQwNzQz/L2NvbnZlcnNpb25z/L3NHNGFoZFh2cms5/bXBlUG5Sb3QzaUZs/emJwckc2ZS1tZXRh/TXpJME1Ua3lOVGRm/TmpJNE5EUTRORFEw/TVRjME5qVTBYekV4/TWpZNU1qY3pOVE15/TVRReE5EQTBNVFpm/Ymk1d2JtYz0tLWxn/LndlYnA",Rádio Guadiana FM - Vila Real de Santo António
 http://sp0.redeaudio.com:9844/;
-#EXTINF:-1, Radio Chipiona FM
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",Radio Chipiona FM
 https://uk3freenew.listen2myradio.com/live.mp3?typeportmount=s1_19223_stream_425423013
-#EXTINF:-1, Radio Isla Cristina
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/4gly7csdRZI6CkcIt0WbnLQBym55qJP8-4UrvcmP-sE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/cmFkb3hvLmNvbS9p/bWFnZXMvc3BhaW4v/cmFkaW8taXNsYS1j/cmlzdGluYS53ZWJw/P3Y9MTc3NDk0MTYw/NA",Radio Isla Cristina
 http://radioserver11.profesionalhosting.com:9442/stream
 
 
