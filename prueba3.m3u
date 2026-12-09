@@ -424,9 +424,30 @@ https://hddn58.skylinewebcams.com/0823livic-1796213247790.ts
 #EXTINF:3.000,
 https://hddn58.skylinewebcams.com/0823livic-1796213253441.ts
 
+########################################################################################################
 
+###### RADIOS
 
-
+#EXTINF:-1, SER+ Sevilla
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_SEVILLA.mp3
+#EXTINF:-1, COPE Más Sevilla
+http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3
+#EXTINF:-1, EDENEX Radio
+https://cervera.eldialdigital.com:23121/stream
+#EXTINF:-1, Echoes of Bluemar Cryosleep
+# URL de emisión directa no localizada; falta confirmar la emisora
+#EXTINF:-1, esRadio Sevilla
+https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3
+#EXTINF:-1, Golo FM
+https://sp0.redeaudio.com/8154/stream/;
+#EXTINF:-1, Radio Sportiva Italia
+https://sportiva.inmystream.it/stream/sportiva
+#EXTINF:-1, Rádio Guadiana FM - Vila Real de Santo António
+http://sp0.redeaudio.com:9844/;
+#EXTINF:-1, Radio Chipiona FM
+https://uk3freenew.listen2myradio.com/live.mp3?typeportmount=s1_19223_stream_425423013
+#EXTINF:-1, Radio Isla Cristina
+# URL de emisión directa no localizada
 
 
 #EXTINF:-1 group-title="Guinea Ecuatorial",TVGE
