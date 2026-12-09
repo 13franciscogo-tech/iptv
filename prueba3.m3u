@@ -441,13 +441,13 @@ https://25453.live.streamtheworld.com/SER_MAS_SEVILLA.mp3?DIST=TuneIn&TGT=TuneIn
 http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3
 #EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/XnyrzIPXxqdKaGMpD4gYJHa3CbYA1CwuoG1_a7FkB78/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMubXl0dW5lci5t/b2JpL21lZGlhL3R2/b3NfcmFkaW9zLzAz/MS9lZGVuZXguNWVj/ZDBlODUucG5n",EDENEX Radio
 https://cervera.eldialdigital.com:23121/stream
-#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",Echoes of Bluemar Cryosleep
-# URL de emisión directa no localizada; falta confirmar la emisora
-#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",esRadio Sevilla
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/_RiWsTJcnU6eGIl_LK-mOV8IoB1Ib2ugX3VPP8VK8lg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cGhvbm9zdGFyLmRl/L2ltYWdlcy9hdXRv/X2NyZWF0ZWQvZWNo/b2VzX29mX2JsdWVt/YXJzMTg0eDE4NC5w/bmc",Echoes of Bluemar Cryosleep
+http://streams.echoesofbluemars.org:8000/bluemars
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/FEIbGt8p8eKWO66YUfH_5Yg6Yxjfy1u5jhLbhEAOCMs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzIzLzEvZXNyYWRp/by1sb2dvLXBuZ19z/ZWVrbG9nby0yMzAy/NjkucG5n,esRadio Sevilla
 https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3
-#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",Golo FM
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/vtlTI_drjyFCqCwRxx9-LWWmtlyVI-0qlwl44Ssbu-k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMubXl0dW5lci5t/b2JpL21lZGlhL3R2/b3NfcmFkaW9zL213/ZDlFcEFhSkoucG5n",Golo FM
 https://sp0.redeaudio.com/8154/stream/;
-#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.sRvci1jYWRlbmEt/c2VyLmpwZw",Gilao FM
+#EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/KkwiUEqiMgg61qSXrGmnM6cRSI9srxamXzUZVGzk5M0/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9jZG4u/c2ludG9uaXphdGUu/bmV0L3IvR2lsYW8t/Rk0ucG5n",Gilao FM
 https://centova.radio.com.pt/proxy/440?mp=/stream&1796815548
 
 #EXTINF:-1 group-title="Radios" tvg-logo="https://imgs.search.brave.com/nGuNbTmcrNSCIxMz4vKD7l2p2hLK_BxcgtLLaxl58c0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMubXl0dW5lci5t/b2JpL21lZGlhL3R2/b3NfcmFkaW9zLzQ4/OS9yYWRpby1zcG9y/dGl2YS5lNGZkOWMz/NC5wbmc",Radio Sportiva Italia
