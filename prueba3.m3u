@@ -120,6 +120,8 @@ https://snooker900.tv/api/live/1080p/stream.m3u8?t=eyJhbGciOiJIUzI1NiJ9.eyJjaCI6
 https://snooker900.tv/api/live/1080p/stream.m3u8?t=eyJhbGciOiJIUzI1NiJ9.eyJjaCI6ImxpdmUiLCJpYXQiOjE3OTU3Nzc5ODAsImV4cCI6MTc5NTc3ODI4MH0.XGHHPuqydtYzaDiQzRthhiMgO99Zdhh7FMFuvxxq4K0
 #EXTINF:-1 group-title="Deportes",Fenerbahce TV
 https://fbtv.fenerbahce.org/fenerbahcetv.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Deportes",Benfica TV
+https://play.saimotv.com/api/proxy?url=https%3A%2F%2Flive.lixe.net%2Fhls%2Fg3%2FBenfica%2520TV%2520PT%2520TV%2Findex.m3u8
 
 ### Webcams  ###
 
