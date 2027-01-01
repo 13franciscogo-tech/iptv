@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 group-title="prueba" tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png",TV+Pet
+https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
+
+
 
 ###  Andalucia ###
 
